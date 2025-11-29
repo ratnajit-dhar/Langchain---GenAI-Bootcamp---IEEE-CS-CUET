@@ -1,0 +1,10 @@
+384
+[0.0012038281420245767, 0.025693779811263084, 0.02979789488017559, -0.03287457302212715, -0.013788696378469467, 0.03997936099767685, 0.08860142529010773, 0.022023338824510574, 0.03505668789148331, 0.01827256567776203]
+--------------------
+Similarity with 'People often call CUET a peaceful green campus.': 0.9107
+
+--------------------
+Similarity with 'The university is surrounded by nature and open spaces.': 0.8043
+
+--------------------
+Similarity with 'Many students enjoy watching sci-fi movies on weekends.': 0.7855

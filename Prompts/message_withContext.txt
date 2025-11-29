@@ -1,0 +1,13 @@
+
+User: Hi
+Bot: Hello! How can I help you today?
+
+User: I study in Chittagong University of Engineering & Technology(CUET)
+Bot: That's great! CUET is a well-regarded institution in Bangladesh. What are you studying there? Are you in your undergraduate or graduate program? 
+
+I'd be happy to help with any academic questions or discuss topics related to your studies. What would you like to talk about regarding your time at CUET?
+
+User: Where do I study
+Bot: You study at Chittagong University of Engineering & Technology (CUET), which is located in Chittagong, Bangladesh. CUET is one of the prominent engineering universities in the country, known for its programs in various engineering and technology disciplines.
+
+The university campus is situated in the Fatehgarh area of Chittagong. Is there something specific about your studies or the university environment you'd like to discuss?

@@ -1,0 +1,27 @@
+
+User: Hi
+Bot: Hello! How can I help you today?
+
+User: I study in CUET
+Bot: That's great! CUET (Central University of Engineering and Technology) is a well-regarded institution. What are you studying there? Are you pursuing engineering or another field? 
+
+If you have any questions about your studies, need help with coursework, or want to discuss anything related to CUET, feel free to ask. I'm here to help!
+
+User: Where do I study
+Bot: I'd be happy to help you think about where to study! To give you the best advice, could you tell me more about what you're looking for? For example:
+
+**If you're asking about physical locations:**
+- Your home (bedroom, living room, library)
+- Local libraries or community centers
+- Cafés or quiet public spaces
+- Study rooms at schools or universities
+
+**If you're asking about educational institutions:**
+- What subject or field interests you?
+- Are you looking for high school, college, university, or professional development?
+- What's your location or preferred area?
+
+**If you're asking about online options:**
+- There are many platforms like Coursera, Khan Academy, edX, Udemy, etc.
+
+What specific type of studying or learning are you interested in? That would help me give you more targeted suggestions!
